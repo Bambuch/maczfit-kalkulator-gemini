@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/maczfit-kalkulator-gemini/static/css/main.e6c13ad2.css",
+    "main.js": "/maczfit-kalkulator-gemini/static/js/main.428f41aa.js",
+    "static/js/453.ff17ffa3.chunk.js": "/maczfit-kalkulator-gemini/static/js/453.ff17ffa3.chunk.js",
+    "index.html": "/maczfit-kalkulator-gemini/index.html",
+    "main.e6c13ad2.css.map": "/maczfit-kalkulator-gemini/static/css/main.e6c13ad2.css.map",
+    "main.428f41aa.js.map": "/maczfit-kalkulator-gemini/static/js/main.428f41aa.js.map",
+    "453.ff17ffa3.chunk.js.map": "/maczfit-kalkulator-gemini/static/js/453.ff17ffa3.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.e6c13ad2.css",
+    "static/js/main.428f41aa.js"
+  ]
+}
